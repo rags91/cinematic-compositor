@@ -7,8 +7,8 @@ bl_info = {
     "blender": (3, 0, 0),
     "location": "Compositor > Sidebar > Cinematic | 3D Viewport > Sidebar > Cinematic",
     "description": "Professional post-processing effects and film grading in Blender sidebar.",
-    "doc_url": "https://github.com/Champolinha/cinematic-compositor",
-    "tracker_url": "https://github.com/Champolinha/cinematic-compositor/issues",
+    "doc_url": "https://github.com/rags91/cinematic-compositor",
+    "tracker_url": "https://github.com/rags91/cinematic-compositor/issues",
     "category": "Compositing",
 }
 

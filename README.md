@@ -18,7 +18,7 @@ Desenvolvido por **Rodrigo Amorim**.
 
 ## Instalação
 
-1. Abra a [última release](https://github.com/Champolinha/cinematic-compositor/releases/latest) e baixe `cinematic_compositor.py` ou `cinematic_compositor-1.1.2.zip` em **Assets**.
+1. Abra a [última release](https://github.com/rags91/cinematic-compositor/releases/latest) e baixe `cinematic_compositor.py` ou `cinematic_compositor-1.1.2.zip` em **Assets**.
 2. No Blender, abra **Edit > Preferences > Add-ons**.
 3. Use **Install from Disk** e selecione o arquivo baixado.
 4. Ative **Custom Cinematic Compositor**.
